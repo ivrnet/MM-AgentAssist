@@ -249,11 +249,17 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Support
 
-- **Documentation**: [Wiki](https://github.com/your-org/mm-agentassist/wiki)
-- **Issues**: [GitHub Issues](https://github.com/your-org/mm-agentassist/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/your-org/mm-agentassist/discussions)
+- **Documentation**: [Wiki](https://github.com/ivrnet/mm-agentassist/wiki)
+- **Issues**: [GitHub Issues](https://github.com/ivrnet/mm-agentassist/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/ivrnet/mm-agentassist/discussions)
 
 ## Acknowledgments
 
 - Built with [React](https://react.dev/) and [Vite](https://vitejs.dev/)
 - Designed for [MediaMaster](https://ivrnet.com/) Agent Assist integration
+
+---
+
+Developed by Ivrnet for Ivrnet's AI Project - Media Master
+
+Project contributor - Prasad Vittaldev
